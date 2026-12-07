@@ -1,4 +1,4 @@
-![Rexy playing a handheld console](./REXY%20GAMING%20NIGHT.webp)
+![Rexy playing games](./rexy-banner.webp)
 
 <div align="center">
 
