@@ -1,16 +1,21 @@
-## Hi there 👋
+![Rexy playing a handheld console](./REXY%20GAMING%20NIGHT.webp)
 
-<!--
-**Mitsubi842007/Mitsubi842007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hey, I'm Mitsubi 🌸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software development student.
+
+</div>
+
+---
+
+## Goals & Projects
+
+---
+
+## Software Development Tools & Languages
+
+- **Front end** — HTML, CSS, JavaScript
+- **Programming** — PHP, Java, Python
+- **Design** — Figma
