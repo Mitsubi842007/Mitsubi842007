@@ -1,8 +1,9 @@
-<img src="./sakura-banner.png" alt="Cherry blossoms framing Mount Fuji at sunset" width="100%">
 
-<img src="./rexy.webp" alt="Rexy holding a handheld console" align="right" width="220">
+<img src="./sakura-profile-banner.webp" alt="Cherry blossoms framing Mount Fuji" width="100%">
 
 # Hey, I'm Mitsubi 🌸
+
+<img src="./rexyTransparentImage.webp" alt="Rexy holding a handheld console" align="right" width="220">
 
 I'm a software development student.
 
