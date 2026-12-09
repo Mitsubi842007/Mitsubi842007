@@ -1,12 +1,12 @@
-![Rexy playing games]()
+<img src="./sakura-banner.png" alt="Cherry blossoms framing Mount Fuji at sunset" width="100%">
 
-<div align="center">
+<img src="./rexy.webp" alt="Rexy holding a handheld console" align="right" width="220">
 
 # Hey, I'm Mitsubi 🌸
 
 I'm a software development student.
 
-</div>
+<br clear="all">
 
 ---
 
