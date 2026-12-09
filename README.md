@@ -1,4 +1,4 @@
-![Rexy playing games](./rexy-banner.webp)
+![Rexy playing games]()
 
 <div align="center">
 
