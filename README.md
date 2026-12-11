@@ -17,6 +17,17 @@ my own OC story [Original Character].
 <br> It's still a work in progress, and I'm excited to
 see it come together!
 
+
+---
+## SOFTWARE DEVELOPMENT TOOLS & LANGUAGES
+<img align="right" width="420" height="156" src="./mitsubi-stats.svg" alt="Mitsubi’s GitHub stats">
+
+| Category | Tools & languages |
+| --- | --- |
+| **Front end** | [![HTML5][html-badge]][html] [![CSS][css-badge]][css] [![JavaScript][js-badge]][js] |
+| **Programming** | [![PHP][php-badge]][php] [![Java][java-badge]][java] [![Python][python-badge]][python] |
+| **Design** | [![Figma][figma-badge]][figma] |
+
 <br clear="all">
 
 ---
@@ -34,20 +45,7 @@ I’ll use these for the website:
 [![JavaScript][js-badge]][js]
 [![PHP][php-badge]][php]
 
-### My Goals on coding
-
-1. Learn more Python.
-2. Improve my coding skills.
-
 ---
-
-## SOFTWARE DEVELOPMENT TOOLS & LANGUAGES
-
-| Category | Tools & languages |
-| --- | --- |
-| **Front end** | [![HTML5][html-badge]][html] [![CSS][css-badge]][css] [![JavaScript][js-badge]][js] |
-| **Programming** | [![PHP][php-badge]][php] [![Java][java-badge]][java] [![Python][python-badge]][python] |
-| **Design** | [![Figma][figma-badge]][figma] |
 
 [hyper-world]: https://github.com/Mitsubi842007/Hyper-world-website
 [html]: https://developer.mozilla.org/en-US/docs/Web/HTML
