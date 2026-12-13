@@ -2,7 +2,7 @@ name: Update profile stats
 on:
   workflow_dispatch:
   schedule:
-    - cron: '21 4 * * *'
+    - cron: '21 * * * *'
 permissions:
   contents: write
 jobs:
